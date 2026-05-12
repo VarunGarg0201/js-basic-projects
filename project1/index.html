@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h3>Color Scheme Switcher</h3>
+   <div class="button-container"><button class="whitebg" onclick="changeColor('white')"><div class="square white"></div></button>
+    <button class="blackbg" onclick="changeColor('black')"><div class="square black"></div></button>
+    <button class="bluebg" onclick="changeColor('blue')"><div class="square blue"></div></button>
+    <button class="yellowbg" onclick="changeColor('yellow')"><div class="square yellow"></div></button></div> 
+    <h3>Try clicking the buttons!</h3>
+</body>
+<script>
+    function changeColor(color) {
+        document.body.style.backgroundColor = color;
+        if(color == 'black'){
+            document.body.style.color = "white";
+        } else {
+            document.body.style.color = "black";
+        } 
+    }
+</script>
+
+</html>

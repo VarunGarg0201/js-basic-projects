@@ -1,0 +1,27 @@
+.btn-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 10px;
+}
+body{
+    text-align: center;    
+}
+.square{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+.yellow{
+    background-color: yellow;
+}
+.blue{
+    background-color: blue;
+}
+.black{
+    background-color: black;
+}
+.white{
+    background-color: white;
+}
